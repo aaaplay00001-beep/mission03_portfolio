@@ -5,7 +5,7 @@
 
 ## 배포 URL
 
-https://aaaplay00001-beep.github.io/저장소이름/
+https://aaaplay00001-beep.github.io/mission03_portfolio/
 
 ## 스크린샷
 
