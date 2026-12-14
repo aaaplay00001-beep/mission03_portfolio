@@ -13,7 +13,7 @@ https://aaaplay00001-beep.github.io/mission03_portfolio/
 ![데스크톱 화면](images/screenshot-desktop.png)
 
 ### 모바일
-![모바일 화면](images/screenshot-mobile.png)
+![모바일 화면](images/screenshot-mobile.jpg)
 
 ### 다크 모드
 ![다크 모드 화면](images/screenshot-dark.png)
