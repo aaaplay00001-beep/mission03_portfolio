@@ -12,6 +12,7 @@
   --font: "Pretendard", "Noto Sans KR", sans-serif;
   --space: 1rem;
   --radius: 12px;
+  --pattern-color: rgb(252, 227, 163);
 }
 
 /* 다크 모드용 변수 (4단계에서 JS로 연결할 거예요) */
@@ -23,6 +24,7 @@
   --primary: #818cf8;
   --card-bg: #1f2937;
   --border: #374151;
+  --pattern-color: rgba(129, 140, 248, 0.18);
 }
 
 /* ===== 2. 기본 설정 ===== */
@@ -413,4 +415,67 @@ img {
 .fade-in.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* ===== 18. About 레이아웃 ===== */
+.about-content {
+  display: flex;
+  flex-direction: column;   /* 모바일: 위아래 */
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.about-text p {
+  margin-bottom: 1rem;
+  line-height: 1.8;
+}
+
+@media (min-width: 768px) {
+  .about-content {
+    flex-direction: row;    /* 태블릿 이상: 좌우 */
+    align-items: flex-start;
+    gap: 2.5rem;
+  }
+}
+
+/* ===== 19. Skills 카드 ===== */
+.skills-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.skill-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.skill-card h3 {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.skill-card p {
+  color: var(--text-soft);
+}
+
+/* ===== 20. 배경 패턴 (격자무늬) ===== */
+body {
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(var(--pattern-color) 1px, transparent 1px),
+    linear-gradient(90deg, var(--pattern-color) 1px, transparent 1px);
+  background-size: 32px 32px; /* 격자 한 칸 크기 */
+}
+.hero {
+  background: transparent; /* 투명하게 해서 body의 점무늬가 보이게 */
 }
